@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shubham Munde | Portfolio</title>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/style.css" />
+  <!-- lottie file -->
+  <script type="module" src="https://unpkg.com/@lottiefiles/dotlottie-wc@latest/dist/dotlottie-wc.js"></script>
+  <script src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.5/dist/dotlottie-wc.js" type="module"></script>
+  <script
+  src="https://unpkg.com/@lottiefiles/dotlottie-wc@0.8.5/dist/dotlottie-wc.js"
+  type="module"
+></script>
+
+  <!-- Scripts -->
+  <script src="/script.js" defer></script>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <div class="nav-logo">&lt;Shubham Munde /&gt;</div>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About Me</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="https://github.com/munde87" target="_blank" rel="noopener">GitHub</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- Hero / About -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-left">
+        <p class="hero-greeting slide-up-delay-1">Hi👋 I'm Full Stack Developer</p>
+        <h1 class="hero-title slide-up-delay-2">SHUBHAM MUNDE</h1>
+        <p class="hero-subtitle slide-up-delay-3">
+          A passionate full stack developer creating efficient, scalable solutions
+        </p>
+
+        <div class="hero-socials slide-up-delay-4">
+          <a href="https://www.linkedin.com/in/shubham-munde-ba5ab4335" target="_blank" aria-label="LinkedIn"
+            class="social-icon">
+            <img
+              src="https://static.vecteezy.com/system/resources/previews/023/986/970/non_2x/linkedin-logo-linkedin-logo-transparent-linkedin-icon-transparent-free-free-png.png"
+              alt="LinkedIn" />
+          </a>
+          <a href="https://www.instagram.com/smash_8767?igsh=MWVheW9wYW1vM2dhZQ==" target="_blank"
+            aria-label="Instagram" class="social-icon">
+            <img src="/public/instaa.png" alt="Instagram" />
+          </a>
+          <a href="https://github.com/munde87" target="_blank" aria-label="GitHub" class="social-icon">
+            <img src="/public/gitthub.png" alt="GitHub" />
+
+          </a>
+        </div>
+
+        <div class="hero-buttons slide-up-delay-5">
+          <a href="https://www.linkedin.com/in/shubham-munde-ba5ab4335" class="btn btn-primary">Let’s Connect 🤝🏻</a>
+          <a href="/public/resume.pdf" class="btn btn-secondary" target="_blank" rel="noopener">My Resume</a>
+        </div>
+      </div>
+
+      <!-- Tech icon orbit -->
+      <div class="hero-right">
+        <div class="hero-visual tech-orbit-card">
+          <div class="orbit-grid">
+            <!-- LIGHT ICONS -->
+            <div class="orbit-icon orbit-1 orbit-light">
+              <img src="/public/Nextjs.png" alt="Next" />
+            </div>
+            <div class="orbit-icon orbit-2 orbit-light">
+              <img
+                src="https://media.licdn.com/dms/image/v2/D4E12AQFfe1nZbaWdMw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1698604163003?e=2147483647&v=beta&t=zrcrB8lfoVmZo0LcSLgut3A_4PwE6YFe9EK3iy17L2Y"
+                alt="JavaScript" />
+            </div>
+            <div class="orbit-icon orbit-3 orbit-light">
+              <img src="/public/nodejs.png" alt="NodeJS" />
+            </div>
+            <div class="orbit-icon orbit-4 orbit-light">
+              <img src="https://cdn.worldvectorlogo.com/logos/mongodb-icon-1.svg" alt="MongoDB" />
+            </div>
+            <div class="orbit-icon orbit-5 orbit-light">
+              <img src="/public/typescript.png" alt="TypeScript" />
+            </div>
+            <div class="orbit-icon orbit-6 orbit-light">
+              <img src="/public/github.png" alt="GitHub" />
+            </div>
+
+            <!-- DARK ICONS -->
+            <div class="orbit-icon orbit-1 orbit-dark">
+              <img src="https://miro.medium.com/1*NJSv6DGoKTloI8d8im98zg.png" alt="React" />
+            </div>
+            <div class="orbit-icon orbit-2 orbit-dark">
+              <img src="/public/linkedin.png" alt="Linkedin" />
+            </div>
+            <div class="orbit-icon orbit-3 orbit-dark">
+              <img src="/public/html.png" alt="HTML" />
+            </div>
+            <div class="orbit-icon orbit-4 orbit-dark">
+              <img src="/public/css.png" alt="CSS" />
+            </div>
+            <div class="orbit-icon orbit-5 orbit-dark">
+              <img src="/public/python.png" alt="Python" />
+            </div>
+            <div class="orbit-icon orbit-6 orbit-dark">
+              <img src="/public/java.png" alt="Java" />
+            </div>
+
+            <!-- Center circle with NEW lottie -->
+            <div class="orbit-center">
+              <div class="orbit-center-inner">
+                <dotlottie-wc src="https://lottie.host/c830df81-f3ca-4c5b-a73b-362aae8bd25e/5JQJ2JYZPJ.lottie" autoplay
+                  loop style="width: 100%; height: 100%;"></dotlottie-wc>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="about-section" id="about">
+    <div class="about-content">
+      <h2 class="about-title">About Me</h2>
+      <p class="about-text">
+        Hi, I’m Shubham!
+        A curious, self-driven, and growth-focused developer who loves building clean UIs, exploring full-stack
+        development, and learning backend technologies like Node.js, Express.js, and MongoDB. I enjoy experimenting,
+        improving my skills, and creating digital experiences that are simple, meaningful, and impactful.
+      </p>
+    </div>
+
+    <div class="about-lottie">
+      <!-- NEW lottie on right -->
+      <div class="about-lottie-box">
+        <dotlottie-wc src="https://lottie.host/1bd4fb9f-4523-409b-997a-f2972f4fb1df/rd38zDxHkh.lottie" autoplay loop
+          style="width: 100%; height: 100%;"></dotlottie-wc>
+      </div>
+    </div>
+
+  </section>
+
+
+  <!-- Skills -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid reveal">
+        <div class="skill-card">
+          <div class=""><img src="/public/html.png" alt="HTML"></div>
+          <h3>HTML</h3>
+          <p>Modern, semantic, and well-structured UI development using HTML.</p>
+        </div>
+        <div class="skill-card">
+          <div class=""><img src="/public/css.png" alt="CSS"></div>
+          <h3>CSS</h3>
+          <p>Modern responsive UI styling with clean, scalable CSS..</p>
+        </div>
+        <div class="skill-card">
+          <div class=""><img
+              src="https://media.licdn.com/dms/image/v2/D4E12AQFfe1nZbaWdMw/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1698604163003?e=2147483647&v=beta&t=zrcrB8lfoVmZo0LcSLgut3A_4PwE6YFe9EK3iy17L2Y"
+              alt="Javascript"></div>
+          <h3>JavaScript</h3>
+          <p>Clean, reusable, high‑performance logic.</p>
+        </div>
+        <div class="skill-card">
+          <div class=""><img src="https://miro.medium.com/1*NJSv6DGoKTloI8d8im98zg.png" alt="React.js"></div>
+          <h3>React.js</h3>
+          <p>Modern, efficient, and scalable UI development with React components.</p>
+        </div>
+        <div class="skill-card">
+          <div class=""><img
+              src="https://images-cdn.openxcell.com/wp-content/uploads/2024/07/25090553/nodejs-inner.webp"
+              alt="Node.js"></div>
+          <h3>Node.js</h3>
+          <p>Modern backend architecture powered by Node.js.</p>
+        </div>
+        <div class="skill-card">
+          <div class=""><img
+              src="https://ajeetchaulagain.com/static/7cb4af597964b0911fe71cb2f8148d64/87351/express-js.png"
+              alt="Express.js"></div>
+          <h3>Express.js</h3>
+          <p>Modern server-side routing and APIs powered by Express.js.</p>
+        </div>
+        <div class="skill-card">
+          <div class=""><img
+              src="https://mongodb.gallerycdn.vsassets.io/extensions/mongodb/mongodb-vscode/1.14.2/1759838715422/Microsoft.VisualStudio.Services.Icons.Default"
+              alt="MongoDB"></div>
+          <h3>MongoDB</h3>
+          <p>Modern, flexible, and scalable data storage with MongoDB.</p>
+        </div>
+        <div class="skill-card">
+          <div class=""><img src="https://techcrunch.com/wp-content/uploads/2010/07/github-logo.png?w=512" alt="GitHub">
+          </div>
+          <h3>Git/GitHub</h3>
+          <p>Modern workflow, versioning, and project hosting powered by GitHub.</p>
+        </div>
+        <div class="skill-card">
+          <div class=""><img
+              src="https://images.g2crowd.com/uploads/product/image/social_landscape/social_landscape_77d7429c23569c5165fdc429d10c2644/canva.png"
+              alt="Canva"></div>
+          <h3>Canva</h3>
+          <p>Modern digital design and branding powered by Canva.</p>
+        </div>
+        <div class="skill-card">
+          <div class=""><img
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/Visual_Studio_Code_1.35_icon.svg/2048px-Visual_Studio_Code_1.35_icon.svg.png"
+              alt="Vs code"></div>
+          <h3>VS-code</h3>
+          <p>Modern developer experience with VS Code’s powerful tools.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="cards-grid reveal">
+        <article class="card">
+          <img src="/public/edunity.png" alt="EDUNITY" class="card-img" />
+          <div class="card-body">
+            <h3>EDUNITY(Colloege-connect)</h3>
+            <p>College Connect is a smart platform that centralizes all college announcements, notes, and updates in one
+              place. It helps students stay informed with real-time information and organized resources. With a clean UI
+              and secure access, it improves communication between students and faculty.</p>
+            <div class="card-actions">
+              <a href="https://unique-dango-5b192f.netlify.app/" class="btn btn-primary btn-sm">Source Code</a>
+
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="/public/ecovidya.png" alt="Eco-vidya" class="card-img" />
+          <div class="card-body">
+            <h3>ECO-VIDYA</h3>
+            <p>EcoVidya lets students learn through fun 2D videos and real-life eco-tasks like planting or recycling.
+              Students earn points for completing tasks, which can be exchanged for eco-friendly rewards. Teachers can
+              assign tasks, monitor progress, and unlock special lessons or game levels.</p>
+            <div class="card-actions">
+              <a href="https://shimmering-jelly-c0b3bd.netlify.app/" class="btn btn-primary btn-sm">Source Code</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="/public/messinfohub.png" alt="MessInfoHub" class="card-img" />
+          <div class="card-body">
+            <h3>MessInfoHub (Mess-finder)</h3>
+            <p>MessInfoHub helps students easily find, compare, and manage mess services. Students can register, explore
+              mess details, provide feedback, and rate their experience. Mess owners can register their mess, update
+              details, manage services, and track feedback from students efficiently.</p>
+            <div class="card-actions">
+              <a href="https://github.com/munde87" class="btn btn-primary btn-sm">Source Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact-section" id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-grid reveal">
+        <div class="contact-info">
+          <h3>Let’s work together</h3>
+          <p>If you like this portfolio and want to collaborate, feel free to reach out.</p>
+
+          
+               <div class="contact-detail">
+      <span class="label">Phone</span>
+      <a href="tel:+91-8767152122">+91-8767152122</a>
+    </div>
+
+    <div class="contact-detail">
+      <span class="label">Email</span>
+      <a href="mailto:shubhammunde8767@gmail.com">shubhammunde8767@gmail.com</a>
+    </div>
+
+    <div class="contact-socials">
+      <a href="https://www.linkedin.com/in/shubham-munde-ba5ab4335" target="_blank" class="contact-social">
+        <img src="/public/linkedin.png" alt="LinkedIn" />
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://www.linkedin.com/in/shubham-munde-ba5ab4335" target="_blank" class="contact-social">
+        <img src="/public/insta.png" alt="Instagram" />
+        <span>Instagram</span>
+      </a>
+      <a href="https://github.com/munde87" target="_blank" class="contact-social">
+        <img src="/public/github.png" alt="GitHub" />
+        <span>GitHub</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- RIGHT: lottie -->
+  <div class="contact-lottie">
+    <dotlottie-wc
+      src="https://lottie.host/aae637c2-9a2a-43a1-8118-42b715d1ca81/N0sMmA7S5Q.lottie"
+      autoplay
+      loop
+      style="width: 100%; height: 100%;"
+    ></dotlottie-wc>
+  </div>
+</div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> Shubham Munde. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+
+</html>
